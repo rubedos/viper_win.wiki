@@ -2,11 +2,12 @@ This site is intended to help developers to integrate Rubedos VIPER™ Perceptio
 
 ## What is Rubedos VIPER™ Perception System?
 Rubedos VIPER™ is a combined 3D sensing and processing unit. The basis of 3D sensing is a passive stereocamera which reads synchronized  images with a certain offset and uses fast computing to reconstruct a 3D image (also known as point cloud) of the environment:
+[![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/YT1.PNG)
+](https://www.youtube.com/watch?v=8TG5Ar1fsE0)
 
-https://www.youtube.com/watch?v=8TG5Ar1fsE0
 
-
-https://www.youtube.com/watch?v=0lW5seDWV84
+[![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/YT2.PNG)
+](https://www.youtube.com/watch?v=0lW5seDWV84)
 
 The primary users of this 3D data are mobile robots, who need to plan and navigate through complex adaptive environments.
 
