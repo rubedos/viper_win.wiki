@@ -6,7 +6,7 @@ Rubedos VIPER™ is a combined 3D sensing and processing unit. The basis of 3D s
 ](https://www.youtube.com/watch?v=8TG5Ar1fsE0)
 
 
-[![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/YT2.PNG)
+[![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/YB2.PNG)
 ](https://www.youtube.com/watch?v=0lW5seDWV84)
 
 The primary users of this 3D data are mobile robots, who need to plan and navigate through complex adaptive environments.
