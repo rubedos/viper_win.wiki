@@ -1,1 +1,1 @@
-2019 © Rubedos (www.rubedos.com, support@rubedos.com)
+2019 © Rubedos R&D department (www.rubedos.com, contact: support@rubedos.com)
