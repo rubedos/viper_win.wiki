@@ -1,4 +1,6 @@
-![Rubedos VIPER Perception System](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/VIPER.png)Welcome to the VIPER for Windows SDK wiki!
+Welcome to the VIPER for Windows SDK wiki!
+
+![Rubedos VIPER Perception System](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/VIPER.png)
 
 * [Overview](Overview)
 * Getting Started
