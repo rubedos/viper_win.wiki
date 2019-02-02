@@ -6,5 +6,5 @@ Welcome to the VIPER for Windows SDK wiki!
 * [Getting Started](Getting-Started)
 * SDK & API Documentation
 * Downloads
-* Support
+* [Support](Support)
 * Apps
