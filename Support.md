@@ -1,4 +1,3 @@
-# Support
 Have any questions? Explore our SDK and documentation:
 
 * [Rubedos VIPER™ ROS SDK for Ubuntu](https://github.com/rubedos/viper_ros)
