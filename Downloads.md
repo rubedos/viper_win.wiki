@@ -3,8 +3,9 @@
 ***
 
 ## Technical Datasheets
-* Rubedos VIPER™ CAD Drawings         - [CVM v4.0.1 - Dimensions.pdf](https://github.com/rubedos/viper_win_api/blob/master/_downloads/CVM%20v4.0.1%20-%20Dimensions.pdf?raw=true)
-* Rubedos VIPER™ CAD 3D model (STEP)  - [CVM Assembly v4.0.1 RC27 shell.zip](https://github.com/rubedos/viper_win_api/blob/master/_downloads/CVM%20Assembly%20v4.0.1%20RC27%20shell.zip?raw=true)
-* Power cable pinout                  - [VIPER Power Cable Pinout.pdf](https://github.com/rubedos/viper_win_api/blob/master/_downloads/VIPER%20Power%20Cable%20Pinout.pdf?raw=true)
+* [[download](http://apt2.rubedos.com/viper/CVM_v4.0.1_-_Dimensions.pdf)] Rubedos VIPER™ CAD Drawings
+* [[download](http://apt2.rubedos.com/viper/CVM_Assembly_v4.0.1_RC27_shell.zip)] Rubedos VIPER™ CAD 3D model (STEP)
+* [[download](http://apt2.rubedos.com/viper/VIPER_Power_Cable_Pinout.pdf)] Power cable pinout
+* [[download](http://apt2.rubedos.com/viper/RUBEDOS_VIPER_datasheet_2018-10-19.pdf)] Rubedos VIPER™ datasheet
 
 ***
