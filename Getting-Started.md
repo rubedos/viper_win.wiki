@@ -1,4 +1,11 @@
-# Installing Rubedos VIPER™  Perception System
+* [Installing Rubedos VIPER™ Perception System](Getting-Started#installing-rubedos-viper-perception-ystem)
+* [Typical operational setup](Getting-Started/#typical-operational-setup)
+* [Software Interfaces](Getting-Started/#software-interfaces)
+
+
+
+
+# Installing Rubedos VIPER™ Perception System
 Perception System Rubedos VIPER™ (or VIPER for short) is designed to be a component of other smart systems - robotics, industrial, surveillance, aerial etc. which are in demand of precise environment data analysis using stereoscopic passive imaging technology and fast parallel computing (NVidia® Jetson TX2 powered by CUDA) in a single unit.
 ![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/image1.png)
 _Fig. 1.Rubedos VIPER™ Perception System unit._
@@ -60,6 +67,9 @@ _Fig. 10. VIPER mounted at close to the ground and pitched upwards_
 It is convenient to attach VIPER at the back of the platform to reduce the blindspot effect. However be advised that sensors of the system must not be obstructed by payloads or robot body.
 ![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/image10.png)
 _Fig. 11. VIPER mounted at the back of the robot to reduce blindspot effect_
+
+## Configuring Rubedos VIPER™ Perception System
+The device initial configuration is accessible via web browser. Check [VIPER configuration guide](https://rubedos.github.io/viper_ros/html/configuration.html#viper-web-panel) for details.
 
 ## Software Interfaces
 Rubedos VIPER™ Perception System is running Robot Operating System framework (16.04, kinetic kame) on Ubuntu 16.04 and thus main software interfaces are ROS topics and services. There are several deployment cases available but in all cases ROS layer is the main communication driver between VIPER and its client.
