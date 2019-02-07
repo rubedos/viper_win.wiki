@@ -20,7 +20,7 @@ _Fig. 1.Rubedos VIPER™ Perception System unit._
 ## Typical operational setup
 Perception System typically is hosted by a computer which consumes its sensing data - raw or pre-processed. For instance when Rubedos VIPER™ is installed on mobile robotic platform then main computer of the robot should read data over ethernet form Perception System using ROS protocols. In most cases host system should be ROS aware but its still possible to host the system on MS Windows platforms.
 
-Rubedos VIPER™ can be powered by 12-24V DC and usually it’s a battery on the host system. It’s important to note that Perception System is a computer and it does not start booting up when power is connected. It’s necessary to install a switch in the host system that is latched shortly when the system must start and to shut it down a ROS web service is called (check SDK documentation for details).
+Rubedos VIPER™ can be powered by 12-24V DC and usually it’s a battery on the host system. It’s important to note that Perception System is a computer and it does not start booting up automatically when power is connected. It’s necessary to install a switch in the host system that is latched shortly when the system must start and to shut it down a ROS service must be called (check SDK documentation for details).
 
 ![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/image2.png)
 _Fig. 2 Operational setup of VIPER in the Host system_
