@@ -4,7 +4,7 @@
 * [Electrical and Data Interfaces](Getting-Started/#electrical-and-data-interfaces)
 * [Mechanical Interfaces](Getting-Started/#mechanical-interfaces)
 * [Typical VIPER Mounting Positions](Getting-Started/#typical-viper-mounting-positions)
-* [Configuring Rubedos VIPER™ Perception System](Getting-Started/#configuring-rubedos-viper-perception-system)
+* [Configuring Rubedos VIPER™ Perception System](#configuring-rubedos-viper-perception-system)
 * [Software Interfaces](Getting-Started/#software-interfaces)
 
 
@@ -75,7 +75,8 @@ It is convenient to attach VIPER at the back of the platform to reduce the blind
 _Fig. 11. VIPER mounted at the back of the robot to reduce blindspot effect_
 
 ## Configuring Rubedos VIPER™ Perception System
-The device initial configuration is accessible via web browser, simply enter device IP address in the URL bar. If you don't know the IP address [use network discovery function](https://rubedos.github.io/viper_ros/html/getting_started.html#viper-discovery) (e.g. via [ROSTools RVizWin] (https://github.com/rubedos/viper_win/wiki/ROS-Tools-for-Windows#rvizwin) application).
+The device initial configuration is accessible via web browser, simply enter device IP address in the URL bar. If you don't know the IP address [use network discovery function](https://rubedos.github.io/viper_ros/html/getting_started.html#viper-discovery) (e.g. via [ROSTools RVizWin] (https://github.com/rubedos/viper_win/wiki/ROS-Tools-for-Windows#rvizwin) application).  
+Make sure to set device namespace ("VIPER instance prefix") and activate the applications that you want to work with. It is also recommended to check if newer software version is available and launch an update.  
 Also check [VIPER configuration guide](https://rubedos.github.io/viper_ros/html/configuration.html#viper-web-panel) for details.
 
 ## Software Interfaces
