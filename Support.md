@@ -11,4 +11,4 @@ Here are useful resources on the Internet that might help you:
 There is a community on the live chat channel on gitter to get quick support to your questions:
 [Rubedos VIPER support/community](https://gitter.im/Rubedos-VIPER-support/community?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 
-Still got problems? Write us: support@rubedos.com
+More questions? Write us: support@rubedos.com
