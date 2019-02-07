@@ -9,3 +9,4 @@ This application is a straightforward way to access device data - when connected
 3. IP of the machine that runs RVizWin. Select specific IP to receive callbacks if PC has more than one.
 4. When connected device information details are displayed here.
 5. A list of topics. Contents depend on currently activated applications on device.
+6. Device configuration. Available only when connected, actual configuration sections appear based on active application list.
