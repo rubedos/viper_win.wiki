@@ -75,7 +75,8 @@ It is convenient to attach VIPER at the back of the platform to reduce the blind
 _Fig. 11. VIPER mounted at the back of the robot to reduce blindspot effect_
 
 ## Configuring Rubedos VIPER™ Perception System
-The device initial configuration is accessible via web browser. Check [VIPER configuration guide](https://rubedos.github.io/viper_ros/html/configuration.html#viper-web-panel) for details.
+The device initial configuration is accessible via web browser, simply enter device IP address in the URL bar. If you don't know the IP address [use network discovery function](https://rubedos.github.io/viper_ros/html/getting_started.html#viper-discovery) (e.g. via ROSTools RVizWin application).
+Also check [VIPER configuration guide](https://rubedos.github.io/viper_ros/html/configuration.html#viper-web-panel) for details.
 
 ## Software Interfaces
 Rubedos VIPER™ Perception System is running Robot Operating System framework (16.04, kinetic kame) on Ubuntu 16.04 and thus main software interfaces are ROS topics and services. There are several deployment cases available but in all cases ROS layer is the main communication driver between VIPER and its client.
