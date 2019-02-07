@@ -1,8 +1,14 @@
 * [Installing Rubedos VIPER™ Perception System](Getting-Started#installing-rubedos-viper-perception-ystem)
-* [Typical operational setup](Getting-Started/#typical-operational-setup)
+* [Typical Operational Setup](Getting-Started/#typical-operational-setup)
+* [Development and Configuration Setup](Getting-Started/#development-and-configuration-setup)
+* [Electrical and Data Interfaces](Getting-Started/#electrical-and-data-interfaces)
+* [Mechanical Interfaces](Getting-Started/#mechanical-interfaces)
+* [Typical VIPER Mounting Positions](Getting-Started/#typical-viper-mounting-positions)
+* [Configuring Rubedos VIPER™ Perception System](Getting-Started/#configuring-rubedos-viper-perception-system)
 * [Software Interfaces](Getting-Started/#software-interfaces)
 
 
+***
 
 
 # Installing Rubedos VIPER™ Perception System
