@@ -1,10 +1,10 @@
-Rubedos VIPER™ can be powerful helper when it comes to adding perception to your mobile robot. When it comes to navigation in adaptive environments the most important thing is to perceive surrounding objects and plan your path towards goal. State of the art solutions use laser scanners which are fast and simple to integrate but have certain limitations, especially when talking about 2D laser scanners - they can miss a lot of obstacles below and above scan line. Obstacle Avoidance application comes to help.
+Rubedos VIPER™ can be powerful helper if you need more perception on your mobile robot. When it comes to navigation in adaptive environments the most important thing is to perceive surrounding objects and plan its path towards the goal. State of the art solutions use laser scanners which are fast and simple to integrate but have certain limitations, especially when talking about 2D laser scanners - they can miss a lot of obstacles below and above scan line. And here Obstacle Avoidance application comes to help.
 
 ## Configuring Laser-scan Volume
 VIPER produces pointcloud of the environment which is reconstructed using stereovision technology. This point-cloud is a set of point where each point has XYZ coordinates and RGB color. The density of it comes from selected resolution and the shape is limited by VIPER’s vertical and horizontal FOV’s
 A first step is to correctly define VIPER transformation (tf) frames. The camera position is defined by _**cvm_base_link**_ frame with respect to the parent frame (usually a base-link frame of the robot, Fig 2.) and points to the center of 1/4'-UNC mounting hole at the bottom of the VIPER (Fig 1.).
 ![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/oo7.png)
-_Fig. 1. VIPER base link and sensor frames location_
+_Fig. 1. VIPER base link and left/right camera links_
 
 ![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/oo8.png)
 _Fig. 2. Ground, ceiling and laserscan definition_
