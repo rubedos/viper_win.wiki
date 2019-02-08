@@ -9,6 +9,7 @@ _Fig. 1. VIPER base link and left/right camera links_
 ![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/oo8.png)
 _Fig. 2. Ground, ceiling and laserscan definition_
 
+The ground and ceiling are planes which define point cloud upper and lower limits. It makes sense to use them to define vertical robot operation volume, because laserscan detects obstacles only in this range.
 The next step is to define volume of the point-cloud which produces laserscan. The volume is limited by ground and ceiling planes which define minimum and maximum object heights to be detected. In VIPER dynamic configuration specify _**cvm_ground_frame**_ which serves as the origin of laserscan and measures transformation from _**cvm_base_link**_ to the ground.
 
  _NOTE: The pointcloud sometimes has noisy reflections from the ground which produce gost-points and as a result - ghost obstacles. Thus it’s recommended to raise ground frame about 5cm above the floor to avoid fake objects in the laserscan._
