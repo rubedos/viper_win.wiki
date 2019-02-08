@@ -39,7 +39,10 @@ _Fig. 8. Scanning volume shown in red. Changing height shall include more ore le
 
 ### Laserscan FOV
 The laserscan produced from point cloud is an imitation of a real laser scanner which has working field of view. VIPER laserscan also needs FOV to be set which depends on the point where cvm_ground_link has been set. It is important to note that FOV should not be exceeding VIPER viewing volume or the resulting laserscan shall incorrectly report that there are no obstacles at the edge and the navigation planner shall incorrectly draw a route:
-![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/oo9.PNG)  
+![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/oo9.png)
+ 
 _Fig. 9. INCORRECT: Laserscan exceeds VIPER viewing volume_
-![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/oo10.PNG)  
+![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/oo10.png)  
 _Fig. 10. Correctly configured laserscan FOV_
+
+Now the VIPER is ready to be integrated into navigation stack of your robot.
