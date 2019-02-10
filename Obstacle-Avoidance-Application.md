@@ -30,7 +30,7 @@ _Fig. 6. Uncalibrated ground - yellow tape at an angle above ground line_
 
 Changing configuration and observing point-cloud it can be seen that VIPER is fixed at about 0.95 m above the ground and rotated about 20 degrees around Y axis. Now the ground is flat:
 ![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/oo5.PNG)  
-_Fig. 7. Aligned ground_
+_Fig. 7. Aligned ground - yellow tape is horizontal and above the ground_
 
 ### Ceiling height
 Having calibrated ground it's a simple task to define ceiling - just play around with height parameter to set laserscan volume.
