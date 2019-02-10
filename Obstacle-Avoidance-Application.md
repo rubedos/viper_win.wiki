@@ -45,6 +45,9 @@ _Fig. 9. INCORRECT: Laserscan exceeds VIPER viewing volume_
 ![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/oo10.png)  
 _Fig. 10. Correctly configured laserscan FOV_
 
+## Software Interfaces
+From here continue on the [VIPER API for ROS](https://rubedos.github.io/viper_ros/html/viper_apps.html#obstacle-detector) or [VIPER API for Windows](https://github.com/rubedos/viper_win) for details how to interface with VIPER on a software level.
+
 ## What's next?
 Now the laserscan of VIPER is ready to be integrated into navigation stack of your robot. A good place to start your next steps are ROS tutorials:
 * [ROS Navigation Tutorial](http://wiki.ros.org/navigation)
