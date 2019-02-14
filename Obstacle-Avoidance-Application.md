@@ -35,7 +35,7 @@ _Fig. 7. Aligned ground - yellow tape is horizontal and above the ground_
 ### Ceiling height
 Having calibrated ground it's a simple task to define ceiling - just play around with height parameter to set laserscan volume.
 ![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/oo6.PNG)  
-_Fig. 8. Scanning volume shown in red. Changing height shall include more ore less points into laserscan calculation_
+_Fig. 8. Scanning volume shown in red. Changing height shall include more or less points into laserscan calculation_
 
 ### Laserscan FOV
 The laserscan produced from point cloud is an imitation of a real laser scanner which has working field of view. VIPER laserscan also needs FOV to be set which depends on the point where cvm_ground_link has been set. It is important to note that FOV should not be exceeding VIPER viewing volume or the resulting laserscan shall incorrectly report that there are no obstacles at the edge and the navigation planner shall incorrectly draw a route:
