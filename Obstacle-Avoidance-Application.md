@@ -11,7 +11,7 @@ _Fig. 2. Ground, ceiling and laserscan definition_
 
 The next step is to define volume of the point-cloud which produces laserscan. The volume is limited by ground and ceiling planes which define minimum and maximum object heights to be detected. In VIPER dynamic configuration specify _**cvm_ground_frame**_ which serves as the origin of laserscan and measures transformation from _**cvm_base_link**_ to the ground.
 
- _NOTE: The pointcloud sometimes has noisy reflections from the ground which produce gost-points and as a result - ghost obstacles. Thus it’s recommended to raise ground frame about 5cm above the floor to avoid fake objects in the laserscan._
+ _NOTE: The pointcloud sometimes has noisy reflections from the ground which produce ghost-points and as a result - ghost obstacles. Thus it’s recommended to raise ground frame about 5cm above the floor to avoid fake objects in the laserscan._
 
 ### Ground alignment
 When VIPER is fixed on the robot, it’s the right moment to configure cvm_ground_link. If CAD drawings of the robot are available then simply calculate transformation (translation and rotation) and specify in ground link dynamic configuration:
