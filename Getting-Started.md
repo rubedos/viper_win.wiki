@@ -33,9 +33,9 @@ _Fig. 3. Development, configuration and evaluation setup_
 
 ## Electrical and Data Interfaces
 Rubedos VIPER™ Perception System has following interfaces:
-* power supply connector (IP68, [pinout](https://github.com/rubedos/viper_win/wiki/Downloads#technical-datasheets)
-* 1GB Ethernet connector, IP68. [[pinout](https://github.com/rubedos/viper_win/wiki/Downloads#technical-datasheets)]
-* USB 2.0 connector (for OTG only), IP68.
+* Power supply connector (IP68, [find pinout here](https://github.com/rubedos/viper_win/wiki/Downloads#technical-datasheets))
+* Ethernet connector (IP68, [find pinout here](https://github.com/rubedos/viper_win/wiki/Downloads#technical-datasheets))
+* micro USB 2.0 connector (IP68)
 ![](https://github.com/rubedos/viper_win/blob/master/Documentation/_images/image9.png)
 _Fig. 4. External interfaces of the VIPER unit_
 
