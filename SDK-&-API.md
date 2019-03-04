@@ -1,4 +1,4 @@
-Select your host system platform:
+Supported platforms of host system:
 * [Ubuntu & ROS](https://rubedos.github.io/viper_ros/html/index.html)
 * [VIPER API for Windows 7, 8 or 10*](https://rubedos.github.io/viper_win_api)
 
